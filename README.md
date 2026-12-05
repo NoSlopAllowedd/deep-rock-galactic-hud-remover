@@ -20,7 +20,7 @@ The mod changes HUD visibility only. It does not effect gameplay or performance.
 
 ## Install
 
-- Install through the [Deep Rock Galactic mod.io page](https://mod.io/g/drg).
+- Install through the [Deep Rock Galactic mod.io page](https://mod.io/g/drg](https://mod.io/g/drg/m/hudremover#description).
 - For manual install using [karl](https://github.com/p8086/karl) is reccomended (works with atomic linux distros) and drag `OLEDHUDRemover_P.pak` into it.
 
 ## Build from source

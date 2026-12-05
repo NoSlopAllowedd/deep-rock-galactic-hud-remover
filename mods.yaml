@@ -1,0 +1,4 @@
+mods:
+  - name: OLEDHUDRemover
+    sources: [HudRemover.cpp, ModHubApiImport.h]
+    external: [/Game/_ModHub]
